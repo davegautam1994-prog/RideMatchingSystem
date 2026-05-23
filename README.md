@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚗 Real-Time Ride Matching System
 
 A production-ready backend system for real-time ride matching platform built with **ASP.NET Core 8**, following Clean Architecture principles.
@@ -262,3 +263,6 @@ GitHub: github.com/davegautam1994-prog
 
 
 
+=======
+# RideMatchingSystem
+>>>>>>> f67094f84ec38f4d7c43d801a4761fd9ae9098bc
