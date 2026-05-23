@@ -1,0 +1,51 @@
+## Build output
+bin/
+obj/
+out/
+output/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+
+## Rider/IDEA
+.idea/
+
+## SQL Server databases
+*.mdf
+*.ldf
+
+## Logs
+logs/
+*.log
+*.txt
+
+## Configuration files with secrets
+appsettings.Development.json
+secrets.json
+
+## OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+## Publish folder
+/publish/
+publish/
+
+## Code coverage
+coverage/
+*.coverage
+*.coverage.xml
+
+## dotnet tools
+.dotnet/
+*.tmp
+*.tmp.dll

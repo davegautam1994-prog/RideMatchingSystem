@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\Learning Project\\RideMatchingSystem.API\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|D:\\Learning Project\\RideMatchingSystem.API\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.api\\controllers\\ridecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|solutionrelative:ridematchingsystem.api\\controllers\\ridecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -102,11 +106,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAAwPwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-23T10:22:22.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\appsettings.json",
               "RelativeDocumentMoniker": "RideMatchingSystem.API\\appsettings.json",
@@ -114,12 +131,11 @@
               "RelativeToolTip": "RideMatchingSystem.API\\appsettings.json",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-22T09:08:35.013Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-22T09:08:35.013Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Program.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.API\\Program.cs",
@@ -131,7 +147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "RiderRepository.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\RiderRepository.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Repositories\\RiderRepository.cs",
@@ -143,7 +159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "IRiderRepository.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRiderRepository.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Interfaces\\IRiderRepository.cs",
@@ -155,7 +171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "RiderController.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\RiderController.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.API\\Controllers\\RiderController.cs",
@@ -167,20 +183,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "RideController.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\RideController.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.API\\Controllers\\RideController.cs",
               "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\RideController.cs",
               "RelativeToolTip": "RideMatchingSystem.API\\Controllers\\RideController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAB8AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-22T08:31:52.869Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "DriverController.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\DriverController.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.API\\Controllers\\DriverController.cs",
@@ -188,12 +204,11 @@
               "RelativeToolTip": "RideMatchingSystem.API\\Controllers\\DriverController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-22T08:31:31.857Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-22T08:31:31.857Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "RideSearchBackgroundService.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Services\\Background\\RideSearchBackgroundService.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Services\\Background\\RideSearchBackgroundService.cs",
@@ -205,7 +220,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "RideMatchingService.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Services\\Matching\\RideMatchingService.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Services\\Matching\\RideMatchingService.cs",
@@ -217,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "RideRepository.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\RideRepository.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Repositories\\RideRepository.cs",
@@ -229,7 +244,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "DriverRepository.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\DriverRepository.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Repositories\\DriverRepository.cs",
@@ -241,7 +256,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "Repository.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\Repository.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Repositories\\Repository.cs",
@@ -253,7 +268,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "DesignTimeDbContextFactory.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
@@ -265,7 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
@@ -277,7 +292,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "IRideRepository.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRideRepository.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Interfaces\\IRideRepository.cs",
@@ -289,7 +304,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "IDriverRepository.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IDriverRepository.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Interfaces\\IDriverRepository.cs",
@@ -301,7 +316,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "IRepository.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRepository.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Interfaces\\IRepository.cs",
@@ -313,7 +328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "RiderDtos.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\DTOs\\RiderDtos.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\DTOs\\RiderDtos.cs",
@@ -325,7 +340,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "DriverDtos.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\DTOs\\DriverDtos.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\DTOs\\DriverDtos.cs",
@@ -337,7 +352,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "Ride.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Ride.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Entities\\Ride.cs",
@@ -349,7 +364,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "Rider.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Rider.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Entities\\Rider.cs",
@@ -361,7 +376,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Driver.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Driver.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Entities\\Driver.cs",
@@ -373,7 +388,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\BaseEntity.cs",
               "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Entities\\BaseEntity.cs",
