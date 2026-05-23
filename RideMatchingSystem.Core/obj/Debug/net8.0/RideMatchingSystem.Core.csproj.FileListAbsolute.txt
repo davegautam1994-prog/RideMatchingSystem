@@ -1,0 +1,11 @@
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\bin\Debug\net8.0\RideMatchingSystem.Core.deps.json
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\bin\Debug\net8.0\RideMatchingSystem.Core.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\bin\Debug\net8.0\RideMatchingSystem.Core.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\obj\Debug\net8.0\RideMatchingSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\obj\Debug\net8.0\RideMatchingSystem.Core.AssemblyInfoInputs.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\obj\Debug\net8.0\RideMatchingSystem.Core.AssemblyInfo.cs
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\obj\Debug\net8.0\RideMatchingSystem.Core.csproj.CoreCompileInputs.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\obj\Debug\net8.0\RideMatchingSystem.Core.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\obj\Debug\net8.0\refint\RideMatchingSystem.Core.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\obj\Debug\net8.0\RideMatchingSystem.Core.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Core\obj\Debug\net8.0\ref\RideMatchingSystem.Core.dll

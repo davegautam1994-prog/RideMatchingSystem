@@ -1,0 +1,17 @@
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatchingSystem.Infrastructure.csproj.AssemblyReference.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatchingSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatchingSystem.Infrastructure.AssemblyInfoInputs.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatchingSystem.Infrastructure.AssemblyInfo.cs
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatchingSystem.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\bin\Debug\net8.0\RideMatchingSystem.Infrastructure.deps.json
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\bin\Debug\net8.0\RideMatchingSystem.Infrastructure.runtimeconfig.json
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\bin\Debug\net8.0\RideMatchingSystem.Infrastructure.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\bin\Debug\net8.0\RideMatchingSystem.Infrastructure.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\bin\Debug\net8.0\RideMatchingSystem.Core.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\bin\Debug\net8.0\RideMatchingSystem.Core.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatc.28115F06.Up2Date
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatchingSystem.Infrastructure.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\refint\RideMatchingSystem.Infrastructure.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatchingSystem.Infrastructure.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\RideMatchingSystem.Infrastructure.genruntimeconfig.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Infrastructure\obj\Debug\net8.0\ref\RideMatchingSystem.Infrastructure.dll

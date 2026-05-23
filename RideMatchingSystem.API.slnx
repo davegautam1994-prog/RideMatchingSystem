@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+    <File Path="SETUP.md" />
+  </Folder>
+  <Project Path="RideMatchingSystem.API/RideMatchingSystem.API.csproj" />
+  <Project Path="RideMatchingSystem.Core/RideMatchingSystem.Core.csproj" />
+  <Project Path="RideMatchingSystem.Infrastructure/RideMatchingSystem.Infrastructure.csproj" />
+  <Project Path="RideMatchingSystem.Services/RideMatchingSystem.Services.csproj" />
+</Solution>

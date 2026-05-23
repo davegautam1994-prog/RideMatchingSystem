@@ -1,0 +1,6 @@
+@RideMatchingSystem.API_HostAddress = http://localhost:5289
+
+GET {{RideMatchingSystem.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

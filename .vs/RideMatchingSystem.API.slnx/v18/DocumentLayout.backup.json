@@ -1,0 +1,391 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Learning Project\\RideMatchingSystem.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.api\\controllers\\ridecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|solutionrelative:ridematchingsystem.api\\controllers\\ridecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|solutionrelative:ridematchingsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.api\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|solutionrelative:ridematchingsystem.api\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.api\\controllers\\ridercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|solutionrelative:ridematchingsystem.api\\controllers\\ridercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFEAFF17-0425-F1B6-64A2-E18C68712239}|RideMatchingSystem.Services\\RideMatchingSystem.Services.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.services\\matching\\ridematchingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFEAFF17-0425-F1B6-64A2-E18C68712239}|RideMatchingSystem.Services\\RideMatchingSystem.Services.csproj|solutionrelative:ridematchingsystem.services\\matching\\ridematchingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFEAFF17-0425-F1B6-64A2-E18C68712239}|RideMatchingSystem.Services\\RideMatchingSystem.Services.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.services\\background\\ridesearchbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFEAFF17-0425-F1B6-64A2-E18C68712239}|RideMatchingSystem.Services\\RideMatchingSystem.Services.csproj|solutionrelative:ridematchingsystem.services\\background\\ridesearchbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A2014-DEFC-5B79-0F79-1C911BA12DFC}|RideMatchingSystem.API\\RideMatchingSystem.API.csproj|solutionrelative:ridematchingsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.infrastructure\\repositories\\riderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|solutionrelative:ridematchingsystem.infrastructure\\repositories\\riderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.infrastructure\\repositories\\riderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|solutionrelative:ridematchingsystem.infrastructure\\repositories\\riderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\interfaces\\iriderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\interfaces\\iriderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|solutionrelative:ridematchingsystem.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\interfaces\\iriderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\interfaces\\iriderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|solutionrelative:ridematchingsystem.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.infrastructure\\data\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|solutionrelative:ridematchingsystem.infrastructure\\data\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.infrastructure\\repositories\\driverrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D5E2DA7-8CCC-1992-96AA-500995DBAA59}|RideMatchingSystem.Infrastructure\\RideMatchingSystem.Infrastructure.csproj|solutionrelative:ridematchingsystem.infrastructure\\repositories\\driverrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\interfaces\\idriverrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\interfaces\\idriverrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\dtos\\riderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\dtos\\riderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\dtos\\driverdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\dtos\\driverdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\entities\\ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\entities\\ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\entities\\rider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\entities\\rider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\entities\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\entities\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|d:\\learning project\\ridematchingsystem.api\\ridematchingsystem.core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97207E7E-B79F-FCD1-30D2-36AB6DA1273A}|RideMatchingSystem.Core\\RideMatchingSystem.Core.csproj|solutionrelative:ridematchingsystem.core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "RideMatchingSystem.API\\appsettings.json",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\appsettings.json",
+              "RelativeToolTip": "RideMatchingSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T09:08:35.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.API\\Program.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Program.cs",
+              "RelativeToolTip": "RideMatchingSystem.API\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwCgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T09:07:09.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RiderRepository.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\RiderRepository.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Repositories\\RiderRepository.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\RiderRepository.cs",
+              "RelativeToolTip": "RideMatchingSystem.Infrastructure\\Repositories\\RiderRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwBIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:33:32.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IRiderRepository.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRiderRepository.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Interfaces\\IRiderRepository.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRiderRepository.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\Interfaces\\IRiderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:32:59.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RiderController.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\RiderController.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.API\\Controllers\\RiderController.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\RiderController.cs",
+              "RelativeToolTip": "RideMatchingSystem.API\\Controllers\\RiderController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:32:08.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RideController.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\RideController.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.API\\Controllers\\RideController.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\RideController.cs",
+              "RelativeToolTip": "RideMatchingSystem.API\\Controllers\\RideController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:31:52.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DriverController.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\DriverController.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.API\\Controllers\\DriverController.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.API\\Controllers\\DriverController.cs",
+              "RelativeToolTip": "RideMatchingSystem.API\\Controllers\\DriverController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:31:31.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RideSearchBackgroundService.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Services\\Background\\RideSearchBackgroundService.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Services\\Background\\RideSearchBackgroundService.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Services\\Background\\RideSearchBackgroundService.cs",
+              "RelativeToolTip": "RideMatchingSystem.Services\\Background\\RideSearchBackgroundService.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAcwFYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:30:40.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RideMatchingService.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Services\\Matching\\RideMatchingService.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Services\\Matching\\RideMatchingService.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Services\\Matching\\RideMatchingService.cs",
+              "RelativeToolTip": "RideMatchingSystem.Services\\Matching\\RideMatchingService.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAUwBQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:30:25.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RideRepository.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\RideRepository.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Repositories\\RideRepository.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\RideRepository.cs",
+              "RelativeToolTip": "RideMatchingSystem.Infrastructure\\Repositories\\RideRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:29:10.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DriverRepository.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\DriverRepository.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Repositories\\DriverRepository.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\DriverRepository.cs",
+              "RelativeToolTip": "RideMatchingSystem.Infrastructure\\Repositories\\DriverRepository.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwEcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:28:57.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Repositories\\Repository.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeToolTip": "RideMatchingSystem.Infrastructure\\Repositories\\Repository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA3wAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:28:44.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "RideMatchingSystem.Infrastructure\\Data\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:28:26.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RideMatchingSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowCwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:26:52.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRideRepository.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRideRepository.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Interfaces\\IRideRepository.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRideRepository.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\Interfaces\\IRideRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:26:15.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IDriverRepository.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IDriverRepository.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Interfaces\\IDriverRepository.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IDriverRepository.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\Interfaces\\IDriverRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:26:01.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Interfaces\\IRepository.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:25:46.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RiderDtos.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\DTOs\\RiderDtos.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\DTOs\\RiderDtos.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\DTOs\\RiderDtos.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\DTOs\\RiderDtos.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA+wCUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:25:12.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DriverDtos.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\DTOs\\DriverDtos.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\DTOs\\DriverDtos.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\DTOs\\DriverDtos.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\DTOs\\DriverDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:24:05.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Ride.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Ride.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Entities\\Ride.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Ride.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\Entities\\Ride.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA0wCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:23:52.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Rider.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Rider.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Entities\\Rider.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Rider.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\Entities\\Rider.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:23:40.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Driver.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Entities\\Driver.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\Driver.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\Entities\\Driver.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:23:31.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "RideMatchingSystem.Core\\Entities\\BaseEntity.cs",
+              "ToolTip": "D:\\Learning Project\\RideMatchingSystem.API\\RideMatchingSystem.Core\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "RideMatchingSystem.Core\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:23:20.278Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

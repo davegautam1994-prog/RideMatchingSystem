@@ -1,0 +1,17 @@
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\RideMatchingSystem.Services.csproj.AssemblyReference.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\RideMatchingSystem.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\RideMatchingSystem.Services.AssemblyInfoInputs.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\RideMatchingSystem.Services.AssemblyInfo.cs
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\RideMatchingSystem.Services.csproj.CoreCompileInputs.cache
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\bin\Debug\net8.0\RideMatchingSystem.Services.deps.json
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\bin\Debug\net8.0\RideMatchingSystem.Services.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\bin\Debug\net8.0\RideMatchingSystem.Services.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\bin\Debug\net8.0\RideMatchingSystem.Core.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\bin\Debug\net8.0\RideMatchingSystem.Infrastructure.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\bin\Debug\net8.0\RideMatchingSystem.Core.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\bin\Debug\net8.0\RideMatchingSystem.Infrastructure.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\RideMatc.B6AE4AE5.Up2Date
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\RideMatchingSystem.Services.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\refint\RideMatchingSystem.Services.dll
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\RideMatchingSystem.Services.pdb
+D:\Learning Project\RideMatchingSystem.API\RideMatchingSystem.Services\obj\Debug\net8.0\ref\RideMatchingSystem.Services.dll
